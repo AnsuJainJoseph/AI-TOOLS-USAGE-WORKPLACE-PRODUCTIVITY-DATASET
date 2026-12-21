@@ -12,51 +12,78 @@ Organizations need to understand whether AI adoption is associated with better w
 Project Objectives
 
 •	Analyse AI tool usage across industries and job roles.
+
 •	Identify the most commonly used AI tools.
+
 •	Examine daily AI usage hours and productivity changes.
+
 •	Explore task automation and time saved through AI usage.
+
 •	Examine job satisfaction, company size, working type, learning time and concerns about AI replacing jobs.
+
 •	Generate actionable workplace insights.
 
 Dataset Information
 
 •	Dataset: AI Tools Usage & Workplace Productivity Dataset
+
 •	Source: Kaggle
+
 •	Size: 30,000 records and 21 original columns
+
 •	Domain: HR and Workforce Analytics
+
 •	Format: CSV
+
 
 Tools and Technologies
 
 •	Python and Jupyter Notebook
+
 •	Pandas and NumPy
+
 •	Matplotlib and Seaborn
 
 Project Workflow
 
 1.	Problem definition and dataset selection
+
 2.	Data inspection and quality checks
+
 3.	Data cleaning and feature creation
+
 4.	Exploratory data analysis and visualization
+
 5.	Descriptive statistics, group by, pivot tables and correlation analysis
+
 6.	Business insights and recommendations
 
 Key Findings
 
 •	Midjourney had the highest primary-tool count (5,099), while Gemini had the lowest (4,927). Usage was relatively balanced across six tools.
+
 •	10,086 employees reported increased productivity, 9,992 reported no change and 9,922 reported decreased productivity.
+
 •	Average daily AI usage was approximately 2.50 hours, with an average reported time saving of 89.71 minutes per day.
+
 •	The average percentage of tasks automated was approximately 39.31%.
+
 •	Daily AI usage showed almost no linear correlation with time saved or tasks automated.
+
 •	Technology recorded the highest average daily AI usage among the six industries.
 
 Business Recommendations
 
 •	Provide role-based AI training and guidance.
+
 •	Match AI tools to workplace tasks and employee requirements.
+
 •	Monitor productivity and time-saving outcomes regularly.
+
 •	Identify repetitive tasks suitable for automation.
+
 •	Collect employee feedback to understand adoption challenges.
+
 
 Conclusion
 
@@ -66,10 +93,15 @@ These results describe associations in the dataset and do not establish that AI 
 Learning Outcomes
 
 This project strengthened my practical skills in:
+
 •	Data cleaning and preprocessing
+
 •	Exploratory data analysis (EDA)
+
 •	Statistical analysis and interpretation
+
 •	Data visualization using Matplotlib and Seaborn
+
 •	Business insight generation and HR analytics
 
 Future Scope and Limitations
